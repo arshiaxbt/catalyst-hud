@@ -1,0 +1,24 @@
+{
+  "name": "catalyst-hud",
+  "version": "0.1.0",
+  "description": "Primary-source catalyst verifier for prediction markets & Even Realities G2 smart-glasses HUDs, powered by Firecrawl v2 + Alexandria.",
+  "type": "module",
+  "license": "MIT",
+  "author": "arshiaxbt <55029783+arshiaxbt@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arshiaxbt/catalyst-hud.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "catalyst-hud": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/cli.mjs",
+    "demo": "node ./src/cli.mjs --demo --query \"Federal Reserve interest rate decision\"",
+    "live:polymarket": "node ./src/cli.mjs --live-markets --demo",
+    "test": "node --test ./test/catalyst-hud.test.mjs"
+  }
+}
